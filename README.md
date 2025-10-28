@@ -1,13 +1,13 @@
-# 💜 PromptLab  
-### Where AI meets Imagination ✨  
+# 💜 PromptLab Studio
+### Where Imagination Meets AI ✨  
 
-Welcome to **PromptLab** — a creative hub where art and AI come together.  
+Welcome to **PromptLab Studio** — a creative hub where art and AI come together.  
 We explore the beauty of **AI-generated visuals**, **creative prompts**, and **digital storytelling** that inspire creators and dreamers alike.  
 
 ---
 
 ### 🌸 About Me  
-Hi, I’m **Angelica Altavano**, founder of **PromptLab**.  
+Hi, I’m **Angelica Altavano**, founder of **PromptLab Studio**.  
 I’m passionate about blending creativity, technology, and imagination — showing how AI can spark new forms of art and expression 💜  
 
 ---
